@@ -854,22 +854,22 @@ Add aliases in `~/.zshrc` as you prefer.
 [`npx skills`](https://skills.sh) installs skills into `~/.agents/skills` (tracked in `~/.agents/.skill-lock.json`). Pi, Claude Code, Cursor, and Codex all pick them up.
 
 ```bash
-npx skills add https://github.com/juliusbrussee/caveman --skill caveman
-npx skills add https://github.com/juliusbrussee/caveman --skill caveman-commit
-npx skills add https://github.com/anthropics/skills --skill frontend-design
-npx skills add https://github.com/vercel-labs/agent-skills --skill web-design-guidelines
-npx skills add https://github.com/mattpocock/skills --skill improve-codebase-architecture
-npx skills add mattpocock/skills
-npx skills add https://github.com/vercel-labs/skills --skill find-skills
-npx skills add https://github.com/typesafe-ai/skills --skill typesafe-ai
-npx skills add https://github.com/pbakaus/impeccable --skill impeccable
+npx skills add https://github.com/juliusbrussee/caveman --skill caveman --global --all
+npx skills add https://github.com/juliusbrussee/caveman --skill caveman-commit --global --all
+npx skills add https://github.com/anthropics/skills --skill frontend-design --global --all
+npx skills add https://github.com/vercel-labs/agent-skills --skill web-design-guidelines --global --all
+npx skills add https://github.com/mattpocock/skills --skill improve-codebase-architecture --global --all
+npx skills add mattpocock/skills --global --all
+npx skills add https://github.com/vercel-labs/skills --skill find-skills --global --all
+npx skills add https://github.com/typesafe-ai/skills --skill typesafe-ai --global --all
+npx skills add https://github.com/pbakaus/impeccable --skill impeccable --global --all
 ```
 
 Optional extras:
 
 ```bash
-npx skills add https://github.com/mohi-devhub/antivibe --skill antivibe
-npx skills add https://github.com/anthropics/skills --skill doc-coauthoring
+npx skills add https://github.com/mohi-devhub/antivibe --skill antivibe --global --all
+npx skills add https://github.com/anthropics/skills --skill doc-coauthoring --global --all
 ```
 
 The `context7-mcp` skill comes with Context7 (Phase 10).
